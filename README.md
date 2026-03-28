@@ -1,6 +1,16 @@
-# AIMS Frontend
+---
+title: Autonomous Incident Management System
+emoji: 🚨
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_file: Dockerfile.frontend-hf
+pinned: false
+---
 
-React 18 + Material-UI dashboard for the Autonomous Incident Management System.
+# Autonomous Incident Management System (AIMS)
+
+An AI-powered incident management and alert correlation system with autonomous response capabilities using free Ollama LLM.
 
 ## 🚀 Quick Start
 
